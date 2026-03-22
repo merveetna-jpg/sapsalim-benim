@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<title>sapsalimm 💙</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #5a0f1c;
+    color: white;
+    text-align: center;
+    overflow: hidden;
+}
+
+/* Sayfa */
+.section {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.active {
+    display: flex;
+}
+
+/* Yazı animasyonu */
+.fade {
+    animation: fadeIn 2s ease;
+}
+
+@keyframes fadeIn {
+    from {opacity: 0; transform: translateY(20px);}
+    to {opacity: 1; transform: translateY(0);}
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.small {
+    font-size: 16px;
+    max-width: 700px;
+}
+
+/* Buton */
+button {
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+}
+
+/* Kalpler */
+.heart {
+    position: fixed;
+    color: #ff4d6d;
+    animation: floatUp 5s linear infinite;
+}
+
+@keyframes floatUp {
+    0% {transform: translateY(100vh); opacity:1;}
+    100% {transform: translateY(-10vh); opacity:0;}
+}
+
+.secret {
+    display: none;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- ARKA PLAN MÜZİK -->
+<audio id="bgMusic" loop>
+<source src="muzik.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 1 -->
+<div class="section active fade">
+<h1>fikrini birazcık çalmış olabilirim ama sana ÖZELLİKLE söylemek istediğim şeyler var</h1>
+<button onclick="startExperience(this)">Devam et</button>
+</div>
+
+<!-- 2 -->
+<div class="section fade">
+<h1>sana ilk ne zaman aşık oldum biliyor musun?</h1>
+<p class="small">
+aslında bundan hâlâ emin değilim, ama sanırım seni sürekli düşünmeye başladığımda çoktan aşık olmuştum (bu da ilişkimize bir ad koymadan önceydi)
+</p>
+<button onclick="next(this)">Devam et</button>
+</div>
+
+<!-- 3 -->
+<div class="section fade">
+<h1>seninle ilgili sevdiğim şeyleri düşündüm biraz...</h1>
+<p class="small">
+ve sanirim seninle ilgili her şeye aşığım. zekana, kişiliğine, yeteneklerine, görünüşüne, düşünce yapına, sevme şekline, zevkine, ilgi alanlarına ve en çok da kalbine. içinde tüm güzellikleri barındıran kalbine aşığım.
+</p>
+<button onclick="next(this)">Devam et</button>
+</div>
+
+<!-- 4 -->
+<div class="section fade">
+<h1>📸</h1>
+<img src="foto.jpg" width="250" style="border-radius:20px;">
+<p class="small">ben en çok da bu çocuğa aşığım 🤍</p>
+<button onclick="next(this)">Devam et</button>
+</div>
+
+<!-- 5 -->
+<div class="section fade">
+<h1>🎧</h1>
+<audio controls>
+<source src="sesin.mp3" type="audio/mpeg">
+</audio>
+<p class="small">bunu dinlerken ben yanındaymışım gibi düşün</p>
+<button onclick="next(this)">Devam et</button>
+</div>
+
+<!-- 6 -->
+<div class="section fade">
+<h1>sana ne kadar aşık olduğumu tam olarak anlatabilmem imkansız</h1>
+<p class="small">
+ama elimdeki imkanlarla, sana olan sevgimi sonuna kadar hissettirmek istiyorum
+</p>
+<button onclick="next(this)">Devam et</button>
+</div>
+
+<!-- 7 -->
+<div class="section fade">
+<h1>aramızda uzun bir mesafe var biliyorsun...</h1>
+<p class="small">
+ama bu mesafeyi bir an olsun hissettirmediğin için sana çok teşekkür ederim sevgilim 🤍
+</p>
+<button onclick="next(this)">Devam et</button>
+</div>
+
+<!-- 8 -->
+<div class="section fade">
+<h1>birini seç</h1>
+<button onclick="showSecret()">Buna basma</button>
+<p id="secretText" class="secret">basacağını biliyordum :))</p>
+<button onclick="next(this)">Devam et</button>
+</div>
+
+<!-- 9 -->
+<div class="section fade">
+<h1 style="font-family:cursive;">seni gerçekten çok seviyorum</h1>
+<p class="small">
+şu kısacık sürede nasıl bu hale geldiğimizi bilmiyorum ama seni o kadaaaarrr çok seviyorum ki... seni gün içinde her an özlüyorum ve bir an olsun aklımdan çıkaramıyorum. öyle değerli, öyle eşsizsin ki gözümde... hayatım boyunca hiç görmediğim sevgiyi sende bulmuş olmam da çok büyük bir şey benim için. gerçekten sevilmeyi ve önemsenmeyi hak eden tek insansın gözümde. büyük konuşmayı sevmem, o yüzden bunların tamamen gerçek düşüncelerim olduğunu unutma: seni yıldızlardan, koladan, acılı yemeklerden, şarkılardan, yürüyüş yapmaktan, yağmurdan ve mavi renkten daha çok seviyorum. bir anda hayatıma girdin ve sevdiğim her şeyin yerini aldın. sevdiğim her şey seninle daha sevilesi, daha güzel geliyor gözüme. dinlediğim her şarkıdasın, kurduğum her hayaldesin ve gördüğüm her renktesin. sana aşık olmaktan da öte, büyük bir saygı duyuyorum ve her özelliğine hayranım. seni sen olduğun için, benim olduğun için ve görüp görebileceğim en mükemmel insan olduğun için seviyorum. gerçi bunların hiçbiri olmasaydı da bir şekilde yollarımızın kesişeceğini düşünüyorum. ve şartlar ne olursa olsun seni seveceğimi... her evrende, her boyutta bir şekilde bir sürü benzerliğimizin olacağını ve birbirimizi yine bulacağımızı düşünüyorum hatta. bu yüzden içim çok rahat. ve mutluyum. gerçekten çok mutluyum. seninle tanışabilmiş olduğum ve idealin de ötesinde bir sevgiliye sahip olduğum için çok mutluyum. ileride ne olur, işler nasıl ilerler hiç bilmiyorum ama biz biz olarak kaldığımız sürece her şeyi halledebileceğimizden sonuna kadar eminim. seni her halinle seviyorum ve bana layık gördüğün sevgi için de sana çok çok teşekkür ediyorum. o kadar güzel seviyorsun ki... dünyada benden başka hiçbir şeyin önemi yokmuş gibi hissetmemi sağlıyorsun. umarım ben de sana böyle hissettirebiliyorumdur, çünkü bu tamamen gerçek. dünyada, hatta evrende senden daha değerli hiçbir şey yok. sen, ben ve birlikte yaşadığımız, yaşayacağımız her şey; her zaman en değerli şeyler olacak gözümde. seni seviyorum sevgilim. ve dudaklarını bol bol öpmek, sana saatlerce sarılmak istiyorum. ayrıca bugüne kadar bana böyle hissettirebilen tek insansın :)) 
+ee ne zaman evleniyoruz???
+</p>
+</div>
+
+<script>
+function startExperience(btn) {
+    document.getElementById("bgMusic").play();
+    next(btn);
+}
+
+function next(btn) {
+    let current = btn.parentElement;
+    current.classList.remove("active");
+    current.nextElementSibling.classList.add("active");
+}
+
+function showSecret() {
+    document.getElementById("secretText").style.display = "block";
+}
+
+/* Kalp animasyonu */
+setInterval(() => {
+    let heart = document.createElement("div");
+    heart.innerHTML = "💙",
+    heart.className = "heart";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (10 + Math.random()*20) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(() => heart.remove(), 5000);
+}, 400);
+</script>
+
+</body>
+</html>
